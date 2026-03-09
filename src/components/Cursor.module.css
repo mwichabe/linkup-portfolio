@@ -1,0 +1,41 @@
+.dot {
+  position: fixed;
+  width: 12px;
+  height: 12px;
+  background: #00FF87;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transition: width 0.2s, height 0.2s, background 0.2s;
+  mix-blend-mode: difference;
+  will-change: transform;
+}
+
+.dot.clicked {
+  width: 8px;
+  height: 8px;
+}
+
+.dot.hovered {
+  width: 16px;
+  height: 16px;
+  background: #00FF87;
+}
+
+.ring {
+  position: fixed;
+  width: 40px;
+  height: 40px;
+  border: 1.5px solid rgba(0, 255, 135, 0.5);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9998;
+  transition: width 0.3s, height 0.3s, border-color 0.3s;
+  will-change: transform;
+}
+
+.ring.ringHovered {
+  width: 56px;
+  height: 56px;
+  border-color: rgba(0, 255, 135, 0.8);
+}
